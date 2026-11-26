@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+persist/
+data/
+.iox_env
+logs/
+crash.log
+*.key
+*.cert
+*.pem
+*.pid
+*.lock
+.pytest_cache/

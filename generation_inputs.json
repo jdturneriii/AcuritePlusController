@@ -1,0 +1,629 @@
+{
+  "profile": {
+    "editors": [
+      {
+        "id": "acu_temp",
+        "ranges": [
+          {
+            "uom": "17",
+            "min": -150,
+            "max": 150,
+            "step": 0.1,
+            "prec": 1
+          },
+          {
+            "uom": "4",
+            "min": -100,
+            "max": 70,
+            "step": 0.1,
+            "prec": 1
+          }
+        ]
+      },
+      {
+        "id": "acu_hum",
+        "ranges": [
+          {
+            "uom": "22",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "prec": 0
+          }
+        ]
+      },
+      {
+        "id": "acu_press",
+        "ranges": [
+          {
+            "uom": "23",
+            "min": 20,
+            "max": 35,
+            "step": 0.01,
+            "prec": 2
+          },
+          {
+            "uom": "118",
+            "min": 700,
+            "max": 1100,
+            "step": 0.1,
+            "prec": 1
+          },
+          {
+            "uom": "117",
+            "min": 700,
+            "max": 1100,
+            "step": 0.1,
+            "prec": 1
+          },
+          {
+            "uom": "31",
+            "min": 70,
+            "max": 110,
+            "step": 0.01,
+            "prec": 2
+          },
+          {
+            "uom": "127",
+            "min": 500,
+            "max": 850,
+            "step": 0.1,
+            "prec": 1
+          }
+        ]
+      },
+      {
+        "id": "acu_wdir",
+        "ranges": [
+          {
+            "uom": "76",
+            "min": 0,
+            "max": 360,
+            "step": 1,
+            "prec": 0
+          }
+        ]
+      },
+      {
+        "id": "acu_wcard",
+        "ranges": [
+          {
+            "uom": "25",
+            "subset": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15",
+            "names": {
+              "0": "N",
+              "1": "NNE",
+              "2": "NE",
+              "3": "ENE",
+              "4": "E",
+              "5": "ESE",
+              "6": "SE",
+              "7": "SSE",
+              "8": "S",
+              "9": "SSW",
+              "10": "SW",
+              "11": "WSW",
+              "12": "W",
+              "13": "WNW",
+              "14": "NW",
+              "15": "NNW"
+            }
+          }
+        ]
+      },
+      {
+        "id": "acu_speed",
+        "ranges": [
+          {
+            "uom": "48",
+            "min": 0,
+            "max": 200,
+            "step": 0.1,
+            "prec": 1
+          },
+          {
+            "uom": "32",
+            "min": 0,
+            "max": 320,
+            "step": 0.1,
+            "prec": 1
+          },
+          {
+            "uom": "40",
+            "min": 0,
+            "max": 90,
+            "step": 0.1,
+            "prec": 1
+          }
+        ]
+      },
+      {
+        "id": "acu_rain",
+        "ranges": [
+          {
+            "uom": "105",
+            "min": 0,
+            "max": 200,
+            "step": 0.01,
+            "prec": 2
+          },
+          {
+            "uom": "82",
+            "min": 0,
+            "max": 5000,
+            "step": 0.1,
+            "prec": 1
+          }
+        ]
+      },
+      {
+        "id": "acu_rainrt",
+        "ranges": [
+          {
+            "uom": "24",
+            "min": 0,
+            "max": 50,
+            "step": 0.01,
+            "prec": 2
+          },
+          {
+            "uom": "46",
+            "min": 0,
+            "max": 1300,
+            "step": 0.1,
+            "prec": 1
+          }
+        ]
+      },
+      {
+        "id": "acu_lux",
+        "ranges": [
+          {
+            "uom": "36",
+            "min": 0,
+            "max": 200000,
+            "step": 1,
+            "prec": 0
+          }
+        ]
+      },
+      {
+        "id": "acu_uv",
+        "ranges": [
+          {
+            "uom": "71",
+            "min": 0,
+            "max": 20,
+            "step": 0.1,
+            "prec": 1
+          }
+        ]
+      },
+      {
+        "id": "acu_count",
+        "ranges": [
+          {
+            "uom": "56",
+            "min": 0,
+            "max": 100000,
+            "step": 1,
+            "prec": 0
+          }
+        ]
+      },
+      {
+        "id": "acu_dist",
+        "ranges": [
+          {
+            "uom": "116",
+            "min": 0,
+            "max": 100,
+            "step": 0.1,
+            "prec": 1
+          },
+          {
+            "uom": "83",
+            "min": 0,
+            "max": 160,
+            "step": 0.1,
+            "prec": 1
+          }
+        ]
+      },
+      {
+        "id": "acu_battery",
+        "ranges": [
+          {
+            "uom": "25",
+            "subset": "0,1",
+            "names": {
+              "0": "Normal",
+              "1": "Low"
+            }
+          }
+        ]
+      },
+      {
+        "id": "acu_status",
+        "ranges": [
+          {
+            "uom": "25",
+            "subset": "0,1,2",
+            "names": {
+              "0": "Green",
+              "1": "Yellow",
+              "2": "Red"
+            }
+          }
+        ]
+      },
+      {
+        "id": "acu_minutes",
+        "ranges": [
+          {
+            "uom": "45",
+            "min": 0,
+            "max": 525600,
+            "step": 1,
+            "prec": 0
+          }
+        ]
+      },
+      {
+        "id": "ED_CONTROLLER_ST",
+        "ranges": [
+          {
+            "subset": "0,1",
+            "uom": "25",
+            "names": {
+              "0": "Not Connected",
+              "1": "Connected"
+            }
+          }
+        ]
+      }
+    ],
+    "nodedefs": [
+      {
+        "id": "controller",
+        "name": "Acurite Plus",
+        "properties": [
+          {
+            "id": "ST",
+            "name": "Status",
+            "editor": "ED_CONTROLLER_ST"
+          }
+        ],
+        "cmds": {
+          "sends": [],
+          "accepts": [
+            {
+              "id": "DISCOVER",
+              "name": "Refresh Devices",
+              "native": "false"
+            }
+          ]
+        },
+        "links": {
+          "ctl": [],
+          "rsp": []
+        }
+      },
+      {
+        "id": "acuriteatlas",
+        "name": "Acurite Atlas (5-in-1)",
+        "properties": [
+          {
+            "id": "ST",
+            "name": "Device Status",
+            "editor": "acu_status"
+          },
+          {
+            "id": "BATLVL",
+            "name": "Battery Level",
+            "editor": "acu_battery"
+          },
+          {
+            "id": "LAST_CHECKIN",
+            "name": "Minutes Since Last Check-In",
+            "editor": "acu_minutes"
+          },
+          {
+            "id": "CLITEMP",
+            "name": "Temperature",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "CLIHUM",
+            "name": "Humidity",
+            "editor": "acu_hum"
+          },
+          {
+            "id": "DEWPT",
+            "name": "Dew Point",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "FEELS_LIKE",
+            "name": "Feels Like",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "HEATIX",
+            "name": "Heat Index",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "WINDCH",
+            "name": "Wind Chill",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "BARPRES",
+            "name": "Barometric Pressure",
+            "editor": "acu_press"
+          },
+          {
+            "id": "WINDDIR",
+            "name": "Wind Direction",
+            "editor": "acu_wdir"
+          },
+          {
+            "id": "WIND_CARD",
+            "name": "Wind Compass Direction",
+            "editor": "acu_wcard"
+          },
+          {
+            "id": "SPEED",
+            "name": "Wind Speed",
+            "editor": "acu_speed"
+          },
+          {
+            "id": "WIND_AVG",
+            "name": "Average Wind Speed",
+            "editor": "acu_speed"
+          },
+          {
+            "id": "RAIN_TODAY",
+            "name": "Rain Today",
+            "editor": "acu_rain"
+          },
+          {
+            "id": "RAINRT",
+            "name": "Rain Rate",
+            "editor": "acu_rainrt"
+          },
+          {
+            "id": "LUMIN",
+            "name": "Light Intensity",
+            "editor": "acu_lux"
+          },
+          {
+            "id": "UV",
+            "name": "UV Index",
+            "editor": "acu_uv"
+          },
+          {
+            "id": "LTNG_COUNT",
+            "name": "Lightning Strikes",
+            "editor": "acu_count"
+          },
+          {
+            "id": "LTNG_LAST",
+            "name": "Last Strike Distance",
+            "editor": "acu_dist"
+          },
+          {
+            "id": "LTNG_CLOSEST",
+            "name": "Closest Strike Distance",
+            "editor": "acu_dist"
+          }
+        ],
+        "cmds": {
+          "sends": [],
+          "accepts": []
+        },
+        "links": {
+          "ctl": [],
+          "rsp": []
+        }
+      },
+      {
+        "id": "acuritelightningt",
+        "name": "Acurite Lightning Tower",
+        "properties": [
+          {
+            "id": "ST",
+            "name": "Device Status",
+            "editor": "acu_status"
+          },
+          {
+            "id": "BATLVL",
+            "name": "Battery Level",
+            "editor": "acu_battery"
+          },
+          {
+            "id": "LAST_CHECKIN",
+            "name": "Minutes Since Last Check-In",
+            "editor": "acu_minutes"
+          },
+          {
+            "id": "CLITEMP",
+            "name": "Temperature",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "CLIHUM",
+            "name": "Humidity",
+            "editor": "acu_hum"
+          },
+          {
+            "id": "DEWPT",
+            "name": "Dew Point",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "FEELS_LIKE",
+            "name": "Feels Like",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "HEATIX",
+            "name": "Heat Index",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "BARPRES",
+            "name": "Barometric Pressure",
+            "editor": "acu_press"
+          },
+          {
+            "id": "LTNG_COUNT",
+            "name": "Lightning Strikes",
+            "editor": "acu_count"
+          },
+          {
+            "id": "LTNG_LAST",
+            "name": "Last Strike Distance",
+            "editor": "acu_dist"
+          },
+          {
+            "id": "LTNG_CLOSEST",
+            "name": "Closest Strike Distance",
+            "editor": "acu_dist"
+          }
+        ],
+        "cmds": {
+          "sends": [],
+          "accepts": []
+        },
+        "links": {
+          "ctl": [],
+          "rsp": []
+        }
+      },
+      {
+        "id": "acuritedevice",
+        "name": "Acurite Device",
+        "properties": [
+          {
+            "id": "ST",
+            "name": "Device Status",
+            "editor": "acu_status"
+          },
+          {
+            "id": "BATLVL",
+            "name": "Battery Level",
+            "editor": "acu_battery"
+          },
+          {
+            "id": "LAST_CHECKIN",
+            "name": "Minutes Since Last Check-In",
+            "editor": "acu_minutes"
+          },
+          {
+            "id": "CLITEMP",
+            "name": "Temperature",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "CLIHUM",
+            "name": "Humidity",
+            "editor": "acu_hum"
+          },
+          {
+            "id": "DEWPT",
+            "name": "Dew Point",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "HEATIX",
+            "name": "Heat Index",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "BARPRES",
+            "name": "Barometric Pressure",
+            "editor": "acu_press"
+          },
+          {
+            "id": "IN_TEMP",
+            "name": "Indoor Temperature",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "IN_HUM",
+            "name": "Indoor Humidity",
+            "editor": "acu_hum"
+          },
+          {
+            "id": "REM_TEMP",
+            "name": "Remote Temperature",
+            "editor": "acu_temp"
+          },
+          {
+            "id": "REM_HUM",
+            "name": "Remote Humidity",
+            "editor": "acu_hum"
+          },
+          {
+            "id": "SOIL_TEMP",
+            "name": "Soil Temperature",
+            "editor": "acu_temp"
+          }
+        ],
+        "cmds": {
+          "sends": [],
+          "accepts": []
+        },
+        "links": {
+          "ctl": [],
+          "rsp": []
+        }
+      }
+    ],
+    "linkdefs": []
+  },
+  "server_entry": {
+    "name": "Acurite Plus",
+    "desc": "Acurite weather stations through the myAcuRite cloud: Atlas 5-in-1 and Lightning Tower with every available reading (temperature, feels like, humidity, dew point, wind speed/direction, rain, pressure, light, UV, lightning) plus battery level, device status and last check-in.",
+    "type": "python3",
+    "executable": "main.py",
+    "discover": true,
+    "shortPoll": 120,
+    "longPoll": 600,
+    "isyAccess": false,
+    "requireEisyui": false,
+    "authorize": false,
+    "ai_enabled": false,
+    "webhook_enabled": false,
+    "fileUpload": false,
+    "customParams": {
+      "acurite_user": "",
+      "acurite_password": ""
+    },
+    "extra_requirements": [
+      "requests>=2.31.0"
+    ]
+  },
+  "readme_body": "# Acurite Plus for eisy / IoX\n\nReads your Acurite weather stations from the **myAcuRite cloud** (the account you use in the myAcuRite app) and exposes every available reading as node properties. It extends the MIT-licensed [jamespauly/udi-acurite-poly](https://github.com/jamespauly/udi-acurite-poly) and is installed as a separate plugin, so an existing Acurite plugin keeps working while you compare.\n\n## Settings\n\n* **acurite_user** - your myAcuRite email\n* **acurite_password** - your myAcuRite password\n\nIf the login is rejected, polling pauses and a notice appears so your account is not locked out. Save corrected values to resume.\n\n## Nodes and properties\n\nEvery node: **Device Status** (Green/Yellow/Red), **Battery Level** (Normal/Low), **Minutes Since Last Check-In**.\n\n| Node | Readings |\n|---|---|\n| Atlas (5-in-1) | temperature, feels like, heat index, wind chill, humidity, dew point, pressure, wind speed, average wind speed, wind direction (degrees and compass), rain today, rain rate, light intensity, UV index, lightning strikes / last / closest distance |\n| Lightning Tower | temperature, feels like, heat index, humidity, dew point, pressure, lightning strikes / last / closest distance |\n| Acurite Device (anything else) | temperature, humidity, dew point, heat index, pressure, indoor/remote/soil temperature, indoor/remote humidity |\n\nA reading a device does not report is left unset (not shown as 0). Counters the cloud reports as 0 (lightning, rain) are shown as 0.\n\n## Units\n\nUnits follow the unit the myAcuRite API reports for each reading, so US and metric accounts both work. Each editor offers both unit families.\n\n## Good to know\n\n* Polling every 2 minutes; the cloud itself updates every few minutes.\n* **Feels Like:** the cloud omits it when it equals the temperature, so the plugin then shows the temperature.\n* **Wind Speed** is the cloud's `Wind Speed` reading (some third-party tools treat it as the gust); **Average Wind Speed** is `WindSpeedAvg` (a 5 minute average per Acurite's glossary).\n* **Rain Today** is the cloud's `Rainfall` reading, which community sources describe as accumulation since midnight. **Rain Rate** is the cloud's `Rainrate` reading; its exact unit semantics are not confirmed.\n* Water leak, water temperature and water flow sensors are not mapped yet.\n* On the first refresh the log lists every sensor code, value and unit per device at INFO level, and flags codes that are not shown on a node. This is how unmapped sensors are found.\n* Sensor names are taken from the original plugin's source and public community posts about the myAcuRite API. The API is undocumented and may change.\n\n## Requirements\n\n`requests` (installed automatically).",
+  "override_bodies": {
+    "start": "    def start(self):\n        import acurite_nodes as an\n        an.start(self.poly, self.address)\n",
+    "stop": "    def stop(self):\n        import acurite_nodes as an\n        an.stop()\n",
+    "discover": "    def discover(self, *args, **kwargs):\n        import threading\n        import acurite_nodes as an\n        threading.Thread(target=an.refresh, args=(self.poly, self.address, True), daemon=True).start()\n",
+    "shortPoll": "    def shortPoll(self, *args, **kwargs):\n        import acurite_nodes as an\n        an.refresh(self.poly, self.address)\n",
+    "longPoll": "    def longPoll(self, *args, **kwargs):\n        pass\n",
+    "parameterHandler": "    def parameterHandler(self, params):\n        import acurite_nodes as an\n        an.configure(self.poly, self.address, params)\n"
+  },
+  "node_classes": {
+    "acurite_nodes": "\"\"\"Acurite Plus: myAcuRite cloud client, table-driven sensor mapping and device nodes.\n\nBased on jamespauly/udi-acurite-poly (MIT License). See LICENSE.md.\n\nThe myAcuRite cloud returns, per device, a ``sensors`` list and a ``wired_sensors``\nlist whose entries carry ``sensor_code``, ``last_reading_value`` and ``chart_unit``.\nEach node property below is looked up by sensor code. A sensor the device does not\nreport simply leaves that property untouched; it never aborts the update.\n\"\"\"\n\nimport threading\nfrom datetime import datetime, timezone\n\nimport requests\nimport udi_interface\nfrom udi_interface import Node\n\nLOGGER = udi_interface.LOGGER\n\nAPI = 'https://marapi.myacurite.com'\nTIMEOUT = 30\nNOTICE_KEY = 'acurite'\nCONFIG_NOTICE_KEY = 'acurite_config'\n\nCARDINALS = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE',\n             'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW']\nSTATUS_CODES = {'green': 0, 'yellow': 1, 'red': 2}\nBATTERY_CODES = {'normal': 0, 'low': 1}\n\n# unit string reported by the API (lower case, degree sign/spaces removed) -> UOM id\nUNIT_TABLES = {\n    'temp': {'f': 17, 'c': 4},\n    'speed': {'mph': 48, 'km/h': 32, 'kph': 32, 'kmh': 32, 'm/s': 40, 'mps': 40},\n    'dist': {'mi': 116, 'mile': 116, 'miles': 116, 'km': 83},\n    'rain': {'in': 105, 'inch': 105, 'inches': 105, 'mm': 82},\n    'rate': {'in': 24, 'in/hr': 24, 'in/h': 24, 'inches/hour': 24,\n             'mm': 46, 'mm/hr': 46, 'mm/h': 46},\n    'press': {'inhg': 23, 'hpa': 118, 'mb': 117, 'mbar': 117, 'kpa': 31, 'mmhg': 127},\n}\n\n# driver -> (sensor codes in priority order, kind)\n# The API stops sending 'Feels Like' when it equals the temperature, so Feels Like\n# falls back to the plain Temperature reading.\nSENSORS = {\n    'CLITEMP': (['Temperature'], 'temp'),\n    'CLIHUM': (['Humidity'], 'hum'),\n    'DEWPT': (['Dew Point'], 'temp'),\n    'FEELS_LIKE': (['Feels Like', 'Temperature'], 'temp'),\n    'HEATIX': (['Heat Index'], 'temp'),\n    'WINDCH': (['Wind Chill'], 'temp'),\n    'BARPRES': (['Barometric Pressure'], 'press'),\n    'WINDDIR': (['Wind Direction'], 'dir'),\n    'SPEED': (['Wind Speed'], 'speed'),\n    'WIND_AVG': (['WindSpeedAvg'], 'speed'),\n    'RAIN_TODAY': (['Rainfall'], 'rain'),\n    'RAINRT': (['Rainrate'], 'rate'),\n    'LUMIN': (['LightIntensity'], 'lux'),\n    'UV': (['UVIndex'], 'uv'),\n    'LTNG_COUNT': (['LightningStrikeCnt'], 'count'),\n    'LTNG_LAST': (['LightningLastStrikeDist'], 'dist'),\n    'LTNG_CLOSEST': (['LightningClosestStrikeDist'], 'dist'),\n    'IN_TEMP': (['IndoorTemperature'], 'temp'),\n    'IN_HUM': (['IndoorHumidity'], 'hum'),\n    'REM_TEMP': (['Remote Temp'], 'temp'),\n    'REM_HUM': (['Remote Humid'], 'hum'),\n    'SOIL_TEMP': (['Soil Temp'], 'temp'),\n}\nKNOWN_CODES = {code for codes, _kind in SENSORS.values() for code in codes}\n\n_S = {\n    'user': '',\n    'password': '',\n    'token': None,\n    'account': None,\n    'started': False,\n    'auth_failed': False,\n    'nodes': {},\n    'seen': {},\n    'warned': set(),\n    'refresh_lock': threading.Lock(),\n    'net_fail': 0,\n}\n\n# A rejected login / a network or response problem. Built-in exception types are used\n# because every class defined in this module must be a device Node.\nAuthError = PermissionError\nNetError = ConnectionError\n\n\n# --------------------------------------------------------------------------\n# small pure helpers\n# --------------------------------------------------------------------------\n\ndef _num(value):\n    \"\"\"Return value as a finite float, or None.\"\"\"\n    if value is None or isinstance(value, bool):\n        return None\n    try:\n        number = float(value)\n    except (TypeError, ValueError):\n        return None\n    if number != number or number in (float('inf'), float('-inf')):\n        return None\n    return number\n\n\ndef _norm_unit(unit):\n    if unit is None:\n        return ''\n    text = str(unit).strip().lower()\n    for junk in ('\\u00b0', 'deg', ' '):\n        text = text.replace(junk, '')\n    return text\n\n\ndef _warn_once(key, message, *args):\n    if key in _S['warned']:\n        return\n    _S['warned'].add(key)\n    LOGGER.warning(message, *args)\n\n\ndef uom_for(kind, unit):\n    \"\"\"UOM id for a reading of this kind in the given API unit, or None (keep default).\"\"\"\n    table = UNIT_TABLES.get(kind)\n    if not table:\n        return None\n    key = _norm_unit(unit)\n    if key in table:\n        return table[key]\n    if key:\n        _warn_once(('unit', kind, key), 'Unknown %s unit %r from Acurite; showing it in US units', kind, unit)\n    return None\n\n\ndef wind_cardinal(degrees):\n    \"\"\"0-15 index of the 16-point compass direction for a bearing in degrees.\"\"\"\n    return int((float(degrees) % 360) / 22.5 + 0.5) % 16\n\n\ndef minutes_since(stamp, now=None):\n    if not stamp:\n        return None\n    text = str(stamp).strip()\n    if text.endswith('Z'):\n        text = text[:-1] + '+00:00'\n    try:\n        when = datetime.fromisoformat(text)\n    except ValueError:\n        return None\n    if when.tzinfo is None:\n        when = when.replace(tzinfo=timezone.utc)\n    now = now or datetime.now(timezone.utc)\n    return max(0, int((now - when).total_seconds() // 60))\n\n\ndef sensors_by_code(device):\n    \"\"\"Map sensor_code -> sensor dict across both sensor lists of a device.\"\"\"\n    found = {}\n    for key in ('sensors', 'wired_sensors'):\n        for sensor in device.get(key) or []:\n            if isinstance(sensor, dict) and sensor.get('sensor_code'):\n                found[sensor['sensor_code']] = sensor\n    return found\n\n\ndef _dv(driver, uom, name):\n    return {'driver': driver, 'value': 0, 'uom': uom, 'name': name}\n\n\n# --------------------------------------------------------------------------\n# applying one device's data to its node\n# --------------------------------------------------------------------------\n\ndef log_summary(device, sensors, shown_codes):\n    address = str(device.get('id'))\n    codes = tuple(sorted(sensors))\n    if _S['seen'].get(address) == codes:\n        return\n    _S['seen'][address] = codes\n    parts = []\n    for code in sorted(sensors):\n        sensor = sensors[code]\n        parts.append('%s=%s %s' % (code, sensor.get('last_reading_value'), sensor.get('chart_unit') or ''))\n    LOGGER.info('Acurite device %s \"%s\" model=%s battery=%s status=%s last_check_in=%s | %s',\n                address, device.get('name'), device.get('model_code'), device.get('battery_level'),\n                device.get('status_code'), device.get('last_check_in_at'), '; '.join(parts) or 'no sensors')\n    for code in sorted(sensors):\n        if code not in shown_codes:\n            LOGGER.info('Acurite sensor code %r (value %s %s) on model %s is not shown on its node. '\n                        'Report it if you want it added.',\n                        code, sensors[code].get('last_reading_value'),\n                        sensors[code].get('chart_unit') or '', device.get('model_code'))\n\n\ndef apply_device(node, device):\n    \"\"\"Write every reading this node supports. Missing sensors are skipped, never fatal.\"\"\"\n    allowed = {d['driver'] for d in node.drivers}\n    sensors = sensors_by_code(device)\n    shown = set()\n    for driver in allowed:\n        if driver in SENSORS:\n            shown.update(SENSORS[driver][0])\n    log_summary(device, sensors, shown)\n\n    status = STATUS_CODES.get(str(device.get('status_code') or '').strip().lower())\n    if status is not None and 'ST' in allowed:\n        node.setDriver('ST', status)\n    elif device.get('status_code') is not None and status is None:\n        _warn_once(('status', device.get('status_code')), 'Unknown Acurite status code %r', device.get('status_code'))\n\n    battery = BATTERY_CODES.get(str(device.get('battery_level') or '').strip().lower())\n    if battery is not None and 'BATLVL' in allowed:\n        node.setDriver('BATLVL', battery)\n    elif device.get('battery_level') is not None and battery is None:\n        _warn_once(('battery', device.get('battery_level')), 'Unknown Acurite battery level %r', device.get('battery_level'))\n\n    if 'LAST_CHECKIN' in allowed:\n        minutes = minutes_since(device.get('last_check_in_at'))\n        if minutes is not None:\n            node.setDriver('LAST_CHECKIN', minutes)\n\n    wind_degrees = None\n    for driver, (codes, kind) in SENSORS.items():\n        if driver not in allowed:\n            continue\n        sensor = None\n        for code in codes:\n            candidate = sensors.get(code)\n            if candidate is not None and _num(candidate.get('last_reading_value')) is not None:\n                sensor = candidate\n                break\n        if sensor is None:\n            continue\n        value = round(_num(sensor.get('last_reading_value')), 2)\n        uom = uom_for(kind, sensor.get('chart_unit'))\n        if uom is None:\n            node.setDriver(driver, value)\n        else:\n            node.setDriver(driver, value, uom=uom)\n        if driver == 'WINDDIR':\n            wind_degrees = value\n    if 'WIND_CARD' in allowed and wind_degrees is not None:\n        node.setDriver('WIND_CARD', wind_cardinal(wind_degrees))\n\n\n# --------------------------------------------------------------------------\n# nodes\n# --------------------------------------------------------------------------\n\nCOMMON = [\n    _dv('ST', 25, 'Device Status'),\n    _dv('BATLVL', 25, 'Battery Level'),\n    _dv('LAST_CHECKIN', 45, 'Minutes Since Last Check-In'),\n]\n\n\nclass AcuriteAtlas(Node):\n    \"\"\"Atlas 5-in-1 outdoor station (optionally with the lightning detector).\"\"\"\n\n    id = 'acuriteatlas'\n    drivers = COMMON + [\n        _dv('CLITEMP', 17, 'Temperature'),\n        _dv('CLIHUM', 22, 'Humidity'),\n        _dv('DEWPT', 17, 'Dew Point'),\n        _dv('FEELS_LIKE', 17, 'Feels Like'),\n        _dv('HEATIX', 17, 'Heat Index'),\n        _dv('WINDCH', 17, 'Wind Chill'),\n        _dv('BARPRES', 23, 'Barometric Pressure'),\n        _dv('WINDDIR', 76, 'Wind Direction'),\n        _dv('WIND_CARD', 25, 'Wind Compass Direction'),\n        _dv('SPEED', 48, 'Wind Speed'),\n        _dv('WIND_AVG', 48, 'Average Wind Speed'),\n        _dv('RAIN_TODAY', 105, 'Rain Today'),\n        _dv('RAINRT', 24, 'Rain Rate'),\n        _dv('LUMIN', 36, 'Light Intensity'),\n        _dv('UV', 71, 'UV Index'),\n        _dv('LTNG_COUNT', 56, 'Lightning Strikes'),\n        _dv('LTNG_LAST', 116, 'Last Strike Distance'),\n        _dv('LTNG_CLOSEST', 116, 'Closest Strike Distance'),\n    ]\n\n    def update(self, device):\n        apply_device(self, device)\n\n\nclass AcuriteLightningT(Node):\n    \"\"\"Lightning Tower: lightning detector with temperature/humidity/pressure.\"\"\"\n\n    id = 'acuritelightningt'\n    drivers = COMMON + [\n        _dv('CLITEMP', 17, 'Temperature'),\n        _dv('CLIHUM', 22, 'Humidity'),\n        _dv('DEWPT', 17, 'Dew Point'),\n        _dv('FEELS_LIKE', 17, 'Feels Like'),\n        _dv('HEATIX', 17, 'Heat Index'),\n        _dv('BARPRES', 23, 'Barometric Pressure'),\n        _dv('LTNG_COUNT', 56, 'Lightning Strikes'),\n        _dv('LTNG_LAST', 116, 'Last Strike Distance'),\n        _dv('LTNG_CLOSEST', 116, 'Closest Strike Distance'),\n    ]\n\n    def update(self, device):\n        apply_device(self, device)\n\n\nclass AcuriteDevice(Node):\n    \"\"\"Any other Acurite sensor (tower, indoor, remote, soil ...).\"\"\"\n\n    id = 'acuritedevice'\n    drivers = COMMON + [\n        _dv('CLITEMP', 17, 'Temperature'),\n        _dv('CLIHUM', 22, 'Humidity'),\n        _dv('DEWPT', 17, 'Dew Point'),\n        _dv('HEATIX', 17, 'Heat Index'),\n        _dv('BARPRES', 23, 'Barometric Pressure'),\n        _dv('IN_TEMP', 17, 'Indoor Temperature'),\n        _dv('IN_HUM', 22, 'Indoor Humidity'),\n        _dv('REM_TEMP', 17, 'Remote Temperature'),\n        _dv('REM_HUM', 22, 'Remote Humidity'),\n        _dv('SOIL_TEMP', 17, 'Soil Temperature'),\n    ]\n\n    def update(self, device):\n        apply_device(self, device)\n\n\nMODEL_CLASSES = {'Atlas': AcuriteAtlas, 'LightningT': AcuriteLightningT}\n\n\n# --------------------------------------------------------------------------\n# myAcuRite cloud client\n# --------------------------------------------------------------------------\n\ndef _login():\n    try:\n        resp = requests.post(API + '/users/login',\n                             json={'email': _S['user'], 'password': _S['password']},\n                             headers={'Content-Type': 'application/json'}, timeout=TIMEOUT)\n    except requests.RequestException as ex:\n        raise NetError('login request failed: %s' % ex)\n    if resp.status_code in (400, 401, 403, 422):\n        raise AuthError('login rejected (HTTP %s)' % resp.status_code)\n    if resp.status_code != 200:\n        raise NetError('login HTTP %s' % resp.status_code)\n    try:\n        body = resp.json()\n        _S['token'] = body['token_id']\n        _S['account'] = body['user']['account_users'][0]['account_id']\n    except (ValueError, KeyError, IndexError, TypeError) as ex:\n        raise NetError('unexpected login response: %s' % ex)\n\n\ndef _get(path, retry=True):\n    if not _S['token']:\n        _login()\n    try:\n        resp = requests.get(API + path.replace('{account}', str(_S['account'])),\n                            headers={'Content-Type': 'application/json', 'X-ONE-VUE-TOKEN': _S['token']},\n                            timeout=TIMEOUT)\n    except requests.RequestException as ex:\n        raise NetError('request failed: %s' % ex)\n    if resp.status_code in (401, 403) and retry:\n        _S['token'] = None\n        return _get(path, False)\n    if resp.status_code != 200:\n        raise NetError('HTTP %s for %s' % (resp.status_code, path))\n    try:\n        return resp.json()\n    except ValueError as ex:\n        raise NetError('bad JSON: %s' % ex)\n\n\ndef fetch_devices():\n    \"\"\"All devices on every hub of the account.\"\"\"\n    hubs = _get('/accounts/{account}/dashboard/hubs').get('account_hubs') or []\n    devices = {}\n    for hub in hubs:\n        hub_id = hub.get('id')\n        if hub_id is None:\n            continue\n        data = _get('/accounts/{account}/dashboard/hubs/%s' % hub_id)\n        for device in data.get('devices') or []:\n            if isinstance(device, dict) and device.get('id') is not None:\n                devices[str(device['id'])] = device\n    return list(devices.values())\n\n\n# --------------------------------------------------------------------------\n# plugin glue\n# --------------------------------------------------------------------------\n\ndef _notice(poly, key, text=None):\n    try:\n        if text is None:\n            poly.Notices.delete(key)\n        else:\n            poly.Notices[key] = text\n    except Exception as ex:\n        LOGGER.debug('Notice %s update ignored: %s', key, ex)\n\n\ndef configure(poly, primary, params):\n    \"\"\"Store the customer's account settings (CUSTOMPARAMS event).\"\"\"\n    params = params or {}\n    user = str(params.get('acurite_user') or '').strip()\n    password = str(params.get('acurite_password') or '')\n    changed = (user != _S['user']) or (password != _S['password'])\n    _S['user'] = user\n    _S['password'] = password\n    if changed:\n        _S['token'] = None\n        _S['account'] = None\n        _S['auth_failed'] = False\n        _S['net_fail'] = 0\n        _notice(poly, NOTICE_KEY)\n    if user and password:\n        _notice(poly, CONFIG_NOTICE_KEY)\n    else:\n        _notice(poly, CONFIG_NOTICE_KEY, 'Enter your myAcuRite email and password in the plugin configuration.')\n    if changed and _S['started'] and user and password:\n        threading.Thread(target=refresh, args=(poly, primary, True), daemon=True).start()\n    return changed\n\n\ndef start(poly, primary):\n    _S['started'] = True\n    if _S['user'] and _S['password']:\n        threading.Thread(target=refresh, args=(poly, primary, True), daemon=True).start()\n\n\ndef stop():\n    _S['started'] = False\n\n\ndef _node_for(poly, primary, device):\n    address = poly.getValidAddress(str(device['id']))\n    node = _S['nodes'].get(address)\n    if node is None:\n        cls = MODEL_CLASSES.get(device.get('model_code'), AcuriteDevice)\n        name = poly.getValidName(str(device.get('name') or 'Acurite %s' % device['id']))\n        node = cls(poly, primary, address, name)\n        poly.addNode(node)\n        _S['nodes'][address] = node\n        LOGGER.info('Added %s node %s (%s)', cls.id, address, name)\n    return node\n\n\ndef refresh(poly, primary, force=False):\n    \"\"\"Fetch every device from the cloud and update (creating, if needed) its node.\"\"\"\n    if not _S['started'] or not _S['user'] or not _S['password']:\n        return\n    if _S['auth_failed'] and not force:\n        return\n    if not _S['refresh_lock'].acquire(False):\n        return\n    try:\n        _S['auth_failed'] = False\n        try:\n            devices = fetch_devices()\n        except AuthError as ex:\n            _S['auth_failed'] = True\n            _S['token'] = None\n            LOGGER.error('Acurite login failed: %s', ex)\n            _notice(poly, NOTICE_KEY, 'myAcuRite rejected the email/password. Correct them in the plugin '\n                                      'configuration and save. Polling is paused until then.')\n            return\n        except NetError as ex:\n            _S['net_fail'] += 1\n            _S['token'] = None\n            LOGGER.warning('Acurite cloud problem (%d): %s', _S['net_fail'], ex)\n            if _S['net_fail'] >= 3:\n                _notice(poly, NOTICE_KEY, 'Cannot reach the myAcuRite cloud; will keep retrying.')\n            return\n        _S['net_fail'] = 0\n        _notice(poly, NOTICE_KEY)\n        if not devices:\n            LOGGER.warning('The myAcuRite account returned no devices')\n        for device in devices:\n            try:\n                _node_for(poly, primary, device).update(device)\n            except Exception as ex:\n                LOGGER.error('Could not update Acurite device %s: %s', device.get('id'), ex, exc_info=True)\n    except Exception as ex:\n        LOGGER.error('Acurite refresh failed: %s', ex, exc_info=True)\n    finally:\n        _S['refresh_lock'].release()\n"
+  },
+  "tests": {
+    "test_acurite_nodes.py": "import os\nimport sys\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\n\nimport acurite_nodes as an  # noqa: E402\n\n\nclass FakeNode:\n    def __init__(self, cls):\n        self.drivers = cls.drivers\n        self.set = {}\n\n    def setDriver(self, driver, value, report=True, force=False, uom=None, text=None):\n        self.set[driver] = (value, uom)\n\n\ndef sensor(code, value, unit=''):\n    return {'sensor_code': code, 'last_reading_value': value, 'chart_unit': unit}\n\n\ndef device(sensors=None, wired=None, **extra):\n    d = {'id': 1, 'name': 'Yard', 'model_code': 'Atlas', 'battery_level': 'Normal',\n         'status_code': 'green', 'last_check_in_at': '2026-11-26T17:00:00+00:00',\n         'sensors': sensors or [], 'wired_sensors': wired or []}\n    d.update(extra)\n    return d\n\n\ndef test_uom_for_us_and_metric():\n    assert an.uom_for('temp', 'F') == 17\n    assert an.uom_for('temp', '\\u00b0C') == 4\n    assert an.uom_for('speed', 'mph') == 48\n    assert an.uom_for('speed', 'km/h') == 32\n    assert an.uom_for('dist', 'MI') == 116\n    assert an.uom_for('rain', 'mm') == 82\n    assert an.uom_for('press', 'inHg') == 23\n    assert an.uom_for('hum', '%') is None\n    assert an.uom_for('temp', 'weird') is None\n\n\ndef test_num():\n    assert an._num('5.5') == 5.5\n    assert an._num(3) == 3.0\n    assert an._num(None) is None\n    assert an._num('') is None\n    assert an._num('abc') is None\n    assert an._num(True) is None\n    assert an._num(float('nan')) is None\n\n\ndef test_wind_cardinal():\n    assert an.wind_cardinal(0) == 0\n    assert an.CARDINALS[an.wind_cardinal(90)] == 'E'\n    assert an.CARDINALS[an.wind_cardinal(225)] == 'SW'\n    assert an.CARDINALS[an.wind_cardinal(359)] == 'N'\n    assert an.CARDINALS[an.wind_cardinal(11.25)] == 'NNE'\n\n\ndef test_minutes_since():\n    from datetime import datetime, timezone\n    now = datetime(2026, 11, 26, 17, 30, tzinfo=timezone.utc)\n    assert an.minutes_since('2026-11-26T17:00:00+00:00', now) == 30\n    assert an.minutes_since('2026-11-26T17:00:00Z', now) == 30\n    assert an.minutes_since('', now) is None\n    assert an.minutes_since('garbage', now) is None\n    assert an.minutes_since('2026-11-26T18:00:00+00:00', now) == 0\n\n\ndef test_atlas_full_payload():\n    node = FakeNode(an.AcuriteAtlas)\n    d = device(sensors=[\n        sensor('Temperature', '51.1', 'F'), sensor('Humidity', 46, '%'),\n        sensor('Dew Point', 30, 'F'), sensor('Feels Like', 48, 'F'),\n        sensor('Barometric Pressure', 29.9, 'inHg'), sensor('Wind Direction', 270, ''),\n        sensor('Wind Speed', 12, 'mph'), sensor('WindSpeedAvg', 7, 'mph'),\n        sensor('Rainfall', 0.25, 'in'), sensor('LightIntensity', 5000, 'lux'),\n        sensor('UVIndex', 3, ''),\n    ], wired=[sensor('LightningStrikeCnt', 4, ''), sensor('LightningLastStrikeDist', 6, 'MI'),\n              sensor('LightningClosestStrikeDist', 3, 'MI')], battery_level='Low', status_code='yellow')\n    an.apply_device(node, d)\n    assert node.set['BATLVL'][0] == 1\n    assert node.set['ST'][0] == 1\n    assert node.set['CLITEMP'] == (51.1, 17)\n    assert node.set['FEELS_LIKE'] == (48.0, 17)\n    assert node.set['SPEED'] == (12.0, 48)\n    assert node.set['WIND_AVG'] == (7.0, 48)\n    assert node.set['WINDDIR'][0] == 270.0\n    assert an.CARDINALS[node.set['WIND_CARD'][0]] == 'W'\n    assert node.set['RAIN_TODAY'] == (0.25, 105)\n    assert node.set['LTNG_COUNT'][0] == 4\n    assert node.set['LTNG_LAST'] == (6.0, 116)\n    assert 'LAST_CHECKIN' in node.set\n\n\ndef test_missing_sensors_do_not_abort():\n    node = FakeNode(an.AcuriteAtlas)\n    an.apply_device(node, device(sensors=[sensor('Temperature', 50, 'F')]))\n    assert node.set['CLITEMP'][0] == 50.0\n    assert 'RAIN_TODAY' not in node.set\n    assert 'SPEED' not in node.set\n    assert node.set['ST'][0] == 0\n\n\ndef test_feels_like_falls_back_to_temperature_and_keeps_negatives():\n    node = FakeNode(an.AcuriteAtlas)\n    an.apply_device(node, device(sensors=[sensor('Temperature', -5, 'F')]))\n    assert node.set['FEELS_LIKE'] == (-5.0, 17)\n    node2 = FakeNode(an.AcuriteAtlas)\n    an.apply_device(node2, device(sensors=[sensor('Temperature', -5, 'F'), sensor('Feels Like', -18, 'F')]))\n    assert node2.set['FEELS_LIKE'][0] == -18.0\n\n\ndef test_zero_lightning_count_is_reported():\n    node = FakeNode(an.AcuriteLightningT)\n    an.apply_device(node, device(wired=[sensor('LightningStrikeCnt', 0, '')], model_code='LightningT'))\n    assert node.set['LTNG_COUNT'][0] == 0.0\n\n\ndef test_metric_units_select_metric_uoms():\n    node = FakeNode(an.AcuriteAtlas)\n    an.apply_device(node, device(sensors=[sensor('Temperature', 10, 'C'), sensor('Wind Speed', 20, 'km/h'),\n                                          sensor('Rainfall', 3, 'mm')],\n                                 wired=[sensor('LightningLastStrikeDist', 9, 'km')]))\n    assert node.set['CLITEMP'][1] == 4\n    assert node.set['SPEED'][1] == 32\n    assert node.set['RAIN_TODAY'][1] == 82\n    assert node.set['LTNG_LAST'][1] == 83\n\n\ndef test_tower_ignores_wind():\n    node = FakeNode(an.AcuriteLightningT)\n    an.apply_device(node, device(sensors=[sensor('Wind Speed', 9, 'mph'), sensor('Temperature', 60, 'F')]))\n    assert 'SPEED' not in node.set\n    assert node.set['CLITEMP'][0] == 60.0\n\n\ndef test_unknown_status_and_battery_are_ignored():\n    node = FakeNode(an.AcuriteDevice)\n    an.apply_device(node, device(status_code='purple', battery_level='???'))\n    assert 'ST' not in node.set\n    assert 'BATLVL' not in node.set\n\n\ndef test_sensors_by_code_merges_both_lists():\n    found = an.sensors_by_code(device(sensors=[sensor('A', 1)], wired=[sensor('B', 2), {'x': 1}]))\n    assert set(found) == {'A', 'B'}\n\n\nclass FakeNotices(dict):\n    def delete(self, key):\n        self.pop(key, None)\n\n\nclass FakePoly:\n    def __init__(self):\n        self.Notices = FakeNotices()\n\n\ndef test_configure_notices():\n    an._S.update(user='', password='', started=False)\n    poly = FakePoly()\n    an.configure(poly, 'ctl', {})\n    assert an.CONFIG_NOTICE_KEY in poly.Notices\n    assert an.configure(poly, 'ctl', {'acurite_user': ' a@b.c ', 'acurite_password': 'x'}) is True\n    assert an.CONFIG_NOTICE_KEY not in poly.Notices\n    assert an._S['user'] == 'a@b.c'\n    assert an.configure(poly, 'ctl', {'acurite_user': 'a@b.c', 'acurite_password': 'x'}) is False\n\n\ndef test_driver_ids_match_sensor_table():\n    for cls in (an.AcuriteAtlas, an.AcuriteLightningT, an.AcuriteDevice):\n        for d in cls.drivers:\n            name = d['driver']\n            assert name in ('ST', 'BATLVL', 'LAST_CHECKIN', 'WIND_CARD') or name in an.SENSORS, name\n            assert len(name) <= 30\n"
+  },
+  "custom_param_docs": "<h2>Acurite Plus configuration</h2>\n<p>This plugin reads your weather stations from the <b>myAcuRite cloud</b> (the same account you use in the myAcuRite app or website). It does not talk to the stations directly.</p>\n\n<h3>acurite_user</h3>\n<p>The email address of your myAcuRite account.</p>\n\n<h3>acurite_password</h3>\n<p>The password of that account. If the login is rejected, the plugin <b>stops trying</b> and shows a notice, so your account is not locked out. Correct the value and save to try again.</p>\n\n<h3>What you get</h3>\n<ul>\n  <li>One node per device on your account: <b>Atlas (5-in-1)</b>, <b>Lightning Tower</b>, or a generic <b>Acurite Device</b> for anything else.</li>\n  <li>Every node shows <b>Device Status</b> (Green / Yellow / Red), <b>Battery Level</b> (Normal / Low) and <b>Minutes Since Last Check-In</b>.</li>\n  <li>The Atlas adds wind speed, average wind, wind direction (degrees and compass), rain today, rain rate, feels like, heat index, wind chill, UV, light, pressure, dew point and lightning.</li>\n</ul>\n\n<h3>Good to know</h3>\n<ul>\n  <li>Units follow your myAcuRite account settings (US or metric); the plugin reports whatever the cloud sends.</li>\n  <li>The myAcuRite cloud only updates every few minutes, so the plugin checks every 2 minutes.</li>\n  <li>A reading your device does not report is left blank rather than shown as 0. Rain, lightning and similar totals that the cloud reports as 0 are shown as 0.</li>\n  <li><b>Missing a reading?</b> On the first check after start, the plugin log lists every sensor the cloud reports for each device, and flags any it does not know yet. Use that list when asking for support.</li>\n</ul>",
+  "custom_typed_params": null,
+  "controller_class": "Controller",
+  "controller_module": "plugin",
+  "version": "1.0.0"
+}

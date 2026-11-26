@@ -1,0 +1,21 @@
+{
+  "name": "Acurite Plus",
+  "status": "active",
+  "developer": "jdturneriii@outlook.com",
+  "author": "Jim Turner",
+  "purchaseOptions": [],
+  "type": "python3",
+  "path": "/usr/home/eisy-ai/generated_plugins/acurite_plus",
+  "executable": "main.py",
+  "runAs": "admin",
+  "install": "install.sh",
+  "desc": "Acurite weather stations through the myAcuRite cloud: Atlas 5-in-1 and Lightning Tower with every available reading (temperature, feels like, humidity, dew point, wind speed/direction, rain, pressure, light, UV, lightning) plus battery level, device status and last check-in.",
+  "customParams": "{\"acurite_user\": \"\", \"acurite_password\": \"\"}",
+  "discover": true,
+  "fileUpload": false,
+  "isyAccess": false,
+  "requireEisyui": false,
+  "shortPoll": 120,
+  "longPoll": 600,
+  "nsid": "223aebbd-42bc-4d97-9267-a0a9b9a7f85a"
+}

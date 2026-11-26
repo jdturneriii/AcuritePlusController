@@ -1,0 +1,585 @@
+{
+  "editors": [
+    {
+      "id": "acu_temp",
+      "ranges": [
+        {
+          "uom": "17",
+          "min": -150,
+          "max": 150,
+          "step": 0.1,
+          "prec": 1
+        },
+        {
+          "uom": "4",
+          "min": -100,
+          "max": 70,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "acu_hum",
+      "ranges": [
+        {
+          "uom": "22",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "acu_press",
+      "ranges": [
+        {
+          "uom": "23",
+          "min": 20,
+          "max": 35,
+          "step": 0.01,
+          "prec": 2
+        },
+        {
+          "uom": "118",
+          "min": 700,
+          "max": 1100,
+          "step": 0.1,
+          "prec": 1
+        },
+        {
+          "uom": "117",
+          "min": 700,
+          "max": 1100,
+          "step": 0.1,
+          "prec": 1
+        },
+        {
+          "uom": "31",
+          "min": 70,
+          "max": 110,
+          "step": 0.01,
+          "prec": 2
+        },
+        {
+          "uom": "127",
+          "min": 500,
+          "max": 850,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "acu_wdir",
+      "ranges": [
+        {
+          "uom": "76",
+          "min": 0,
+          "max": 360,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "acu_wcard",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15",
+          "names": {
+            "0": "N",
+            "1": "NNE",
+            "2": "NE",
+            "3": "ENE",
+            "4": "E",
+            "5": "ESE",
+            "6": "SE",
+            "7": "SSE",
+            "8": "S",
+            "9": "SSW",
+            "10": "SW",
+            "11": "WSW",
+            "12": "W",
+            "13": "WNW",
+            "14": "NW",
+            "15": "NNW"
+          }
+        }
+      ]
+    },
+    {
+      "id": "acu_speed",
+      "ranges": [
+        {
+          "uom": "48",
+          "min": 0,
+          "max": 200,
+          "step": 0.1,
+          "prec": 1
+        },
+        {
+          "uom": "32",
+          "min": 0,
+          "max": 320,
+          "step": 0.1,
+          "prec": 1
+        },
+        {
+          "uom": "40",
+          "min": 0,
+          "max": 90,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "acu_rain",
+      "ranges": [
+        {
+          "uom": "105",
+          "min": 0,
+          "max": 200,
+          "step": 0.01,
+          "prec": 2
+        },
+        {
+          "uom": "82",
+          "min": 0,
+          "max": 5000,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "acu_rainrt",
+      "ranges": [
+        {
+          "uom": "24",
+          "min": 0,
+          "max": 50,
+          "step": 0.01,
+          "prec": 2
+        },
+        {
+          "uom": "46",
+          "min": 0,
+          "max": 1300,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "acu_lux",
+      "ranges": [
+        {
+          "uom": "36",
+          "min": 0,
+          "max": 200000,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "acu_uv",
+      "ranges": [
+        {
+          "uom": "71",
+          "min": 0,
+          "max": 20,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "acu_count",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 100000,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "acu_dist",
+      "ranges": [
+        {
+          "uom": "116",
+          "min": 0,
+          "max": 100,
+          "step": 0.1,
+          "prec": 1
+        },
+        {
+          "uom": "83",
+          "min": 0,
+          "max": 160,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "acu_battery",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1",
+          "names": {
+            "0": "Normal",
+            "1": "Low"
+          }
+        }
+      ]
+    },
+    {
+      "id": "acu_status",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1,2",
+          "names": {
+            "0": "Green",
+            "1": "Yellow",
+            "2": "Red"
+          }
+        }
+      ]
+    },
+    {
+      "id": "acu_minutes",
+      "ranges": [
+        {
+          "uom": "45",
+          "min": 0,
+          "max": 525600,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "ED_CONTROLLER_ST",
+      "ranges": [
+        {
+          "subset": "0,1",
+          "uom": "25",
+          "names": {
+            "0": "Not Connected",
+            "1": "Connected"
+          }
+        }
+      ]
+    }
+  ],
+  "nodedefs": [
+    {
+      "id": "controller",
+      "name": "Acurite Plus",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Status",
+          "editor": "ED_CONTROLLER_ST"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "DISCOVER",
+            "name": "Refresh Devices",
+            "native": "false"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "acuriteatlas",
+      "name": "Acurite Atlas (5-in-1)",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Device Status",
+          "editor": "acu_status"
+        },
+        {
+          "id": "BATLVL",
+          "name": "Battery Level",
+          "editor": "acu_battery"
+        },
+        {
+          "id": "LAST_CHECKIN",
+          "name": "Minutes Since Last Check-In",
+          "editor": "acu_minutes"
+        },
+        {
+          "id": "CLITEMP",
+          "name": "Temperature",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "CLIHUM",
+          "name": "Humidity",
+          "editor": "acu_hum"
+        },
+        {
+          "id": "DEWPT",
+          "name": "Dew Point",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "FEELS_LIKE",
+          "name": "Feels Like",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "HEATIX",
+          "name": "Heat Index",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "WINDCH",
+          "name": "Wind Chill",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "BARPRES",
+          "name": "Barometric Pressure",
+          "editor": "acu_press"
+        },
+        {
+          "id": "WINDDIR",
+          "name": "Wind Direction",
+          "editor": "acu_wdir"
+        },
+        {
+          "id": "WIND_CARD",
+          "name": "Wind Compass Direction",
+          "editor": "acu_wcard"
+        },
+        {
+          "id": "SPEED",
+          "name": "Wind Speed",
+          "editor": "acu_speed"
+        },
+        {
+          "id": "WIND_AVG",
+          "name": "Average Wind Speed",
+          "editor": "acu_speed"
+        },
+        {
+          "id": "RAIN_TODAY",
+          "name": "Rain Today",
+          "editor": "acu_rain"
+        },
+        {
+          "id": "RAINRT",
+          "name": "Rain Rate",
+          "editor": "acu_rainrt"
+        },
+        {
+          "id": "LUMIN",
+          "name": "Light Intensity",
+          "editor": "acu_lux"
+        },
+        {
+          "id": "UV",
+          "name": "UV Index",
+          "editor": "acu_uv"
+        },
+        {
+          "id": "LTNG_COUNT",
+          "name": "Lightning Strikes",
+          "editor": "acu_count"
+        },
+        {
+          "id": "LTNG_LAST",
+          "name": "Last Strike Distance",
+          "editor": "acu_dist"
+        },
+        {
+          "id": "LTNG_CLOSEST",
+          "name": "Closest Strike Distance",
+          "editor": "acu_dist"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "acuritelightningt",
+      "name": "Acurite Lightning Tower",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Device Status",
+          "editor": "acu_status"
+        },
+        {
+          "id": "BATLVL",
+          "name": "Battery Level",
+          "editor": "acu_battery"
+        },
+        {
+          "id": "LAST_CHECKIN",
+          "name": "Minutes Since Last Check-In",
+          "editor": "acu_minutes"
+        },
+        {
+          "id": "CLITEMP",
+          "name": "Temperature",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "CLIHUM",
+          "name": "Humidity",
+          "editor": "acu_hum"
+        },
+        {
+          "id": "DEWPT",
+          "name": "Dew Point",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "FEELS_LIKE",
+          "name": "Feels Like",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "HEATIX",
+          "name": "Heat Index",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "BARPRES",
+          "name": "Barometric Pressure",
+          "editor": "acu_press"
+        },
+        {
+          "id": "LTNG_COUNT",
+          "name": "Lightning Strikes",
+          "editor": "acu_count"
+        },
+        {
+          "id": "LTNG_LAST",
+          "name": "Last Strike Distance",
+          "editor": "acu_dist"
+        },
+        {
+          "id": "LTNG_CLOSEST",
+          "name": "Closest Strike Distance",
+          "editor": "acu_dist"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "acuritedevice",
+      "name": "Acurite Device",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Device Status",
+          "editor": "acu_status"
+        },
+        {
+          "id": "BATLVL",
+          "name": "Battery Level",
+          "editor": "acu_battery"
+        },
+        {
+          "id": "LAST_CHECKIN",
+          "name": "Minutes Since Last Check-In",
+          "editor": "acu_minutes"
+        },
+        {
+          "id": "CLITEMP",
+          "name": "Temperature",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "CLIHUM",
+          "name": "Humidity",
+          "editor": "acu_hum"
+        },
+        {
+          "id": "DEWPT",
+          "name": "Dew Point",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "HEATIX",
+          "name": "Heat Index",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "BARPRES",
+          "name": "Barometric Pressure",
+          "editor": "acu_press"
+        },
+        {
+          "id": "IN_TEMP",
+          "name": "Indoor Temperature",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "IN_HUM",
+          "name": "Indoor Humidity",
+          "editor": "acu_hum"
+        },
+        {
+          "id": "REM_TEMP",
+          "name": "Remote Temperature",
+          "editor": "acu_temp"
+        },
+        {
+          "id": "REM_HUM",
+          "name": "Remote Humidity",
+          "editor": "acu_hum"
+        },
+        {
+          "id": "SOIL_TEMP",
+          "name": "Soil Temperature",
+          "editor": "acu_temp"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    }
+  ],
+  "linkdefs": []
+}
