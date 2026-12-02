@@ -408,7 +408,7 @@
           "editor": "acu_count"
         },
         {
-          "id": "LTNG_LAST",
+          "id": "DISTANC",
           "name": "Last Strike Distance",
           "editor": "acu_dist"
         },
@@ -482,7 +482,7 @@
           "editor": "acu_count"
         },
         {
-          "id": "LTNG_LAST",
+          "id": "DISTANC",
           "name": "Last Strike Distance",
           "editor": "acu_dist"
         },
@@ -536,6 +536,11 @@
           "editor": "acu_temp"
         },
         {
+          "id": "FEELS_LIKE",
+          "name": "Feels Like",
+          "editor": "acu_temp"
+        },
+        {
           "id": "HEATIX",
           "name": "Heat Index",
           "editor": "acu_temp"
@@ -544,6 +549,31 @@
           "id": "BARPRES",
           "name": "Barometric Pressure",
           "editor": "acu_press"
+        },
+        {
+          "id": "WINDDIR",
+          "name": "Wind Direction",
+          "editor": "acu_wdir"
+        },
+        {
+          "id": "WIND_CARD",
+          "name": "Wind Compass Direction",
+          "editor": "acu_wcard"
+        },
+        {
+          "id": "SPEED",
+          "name": "Wind Speed",
+          "editor": "acu_speed"
+        },
+        {
+          "id": "WIND_AVG",
+          "name": "Average Wind Speed",
+          "editor": "acu_speed"
+        },
+        {
+          "id": "RAIN_TODAY",
+          "name": "Rain Today",
+          "editor": "acu_rain"
         },
         {
           "id": "IN_TEMP",
@@ -566,7 +596,7 @@
           "editor": "acu_hum"
         },
         {
-          "id": "SOIL_TEMP",
+          "id": "SOILT",
           "name": "Soil Temperature",
           "editor": "acu_temp"
         }

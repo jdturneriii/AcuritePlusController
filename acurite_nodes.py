@@ -6,6 +6,10 @@ The myAcuRite cloud returns, per device, a ``sensors`` list and a ``wired_sensor
 list whose entries carry ``sensor_code``, ``last_reading_value`` and ``chart_unit``.
 Each node property below is looked up by sensor code. A sensor the device does not
 report simply leaves that property untouched; it never aborts the update.
+
+Property ids: IoX loads programs at boot before a plugin starts, so a program that
+uses a plugin-defined property id can fail to load (-7121) after a reboot. Where a
+standard id fits (DISTANC, SOILT, ...), it is used instead of a custom one.
 """
 
 import threading
@@ -57,13 +61,13 @@ SENSORS = {
     'LUMIN': (['LightIntensity'], 'lux'),
     'UV': (['UVIndex'], 'uv'),
     'LTNG_COUNT': (['LightningStrikeCnt'], 'count'),
-    'LTNG_LAST': (['LightningLastStrikeDist'], 'dist'),
+    'DISTANC': (['LightningLastStrikeDist'], 'dist'),
     'LTNG_CLOSEST': (['LightningClosestStrikeDist'], 'dist'),
     'IN_TEMP': (['IndoorTemperature'], 'temp'),
     'IN_HUM': (['IndoorHumidity'], 'hum'),
     'REM_TEMP': (['Remote Temp'], 'temp'),
     'REM_HUM': (['Remote Humid'], 'hum'),
-    'SOIL_TEMP': (['Soil Temp'], 'temp'),
+    'SOILT': (['Soil Temp'], 'temp'),
 }
 KNOWN_CODES = {code for codes, _kind in SENSORS.values() for code in codes}
 
@@ -256,7 +260,7 @@ COMMON = [
 
 
 class AcuriteAtlas(Node):
-    """Atlas 5-in-1 outdoor station (optionally with the lightning detector)."""
+    """Atlas outdoor station (model code 'Atlas'), optionally with the lightning detector."""
 
     id = 'acuriteatlas'
     drivers = COMMON + [
@@ -276,7 +280,7 @@ class AcuriteAtlas(Node):
         _dv('LUMIN', 36, 'Light Intensity'),
         _dv('UV', 71, 'UV Index'),
         _dv('LTNG_COUNT', 56, 'Lightning Strikes'),
-        _dv('LTNG_LAST', 116, 'Last Strike Distance'),
+        _dv('DISTANC', 116, 'Last Strike Distance'),
         _dv('LTNG_CLOSEST', 116, 'Closest Strike Distance'),
     ]
 
@@ -296,7 +300,7 @@ class AcuriteLightningT(Node):
         _dv('HEATIX', 17, 'Heat Index'),
         _dv('BARPRES', 23, 'Barometric Pressure'),
         _dv('LTNG_COUNT', 56, 'Lightning Strikes'),
-        _dv('LTNG_LAST', 116, 'Last Strike Distance'),
+        _dv('DISTANC', 116, 'Last Strike Distance'),
         _dv('LTNG_CLOSEST', 116, 'Closest Strike Distance'),
     ]
 
@@ -305,20 +309,31 @@ class AcuriteLightningT(Node):
 
 
 class AcuriteDevice(Node):
-    """Any other Acurite sensor (tower, indoor, remote, soil ...)."""
+    """Any other Acurite device, including the '5in1WS' 5-in-1 station.
+
+    Carries the wind, rain and feels-like readings a 5in1WS reports (it sends
+    Rainfall, Wind Speed, WindSpeedAvg, Wind Direction and Feels Like, but no
+    Rainrate/UV/light), plus indoor/remote/soil sensors.
+    """
 
     id = 'acuritedevice'
     drivers = COMMON + [
         _dv('CLITEMP', 17, 'Temperature'),
         _dv('CLIHUM', 22, 'Humidity'),
         _dv('DEWPT', 17, 'Dew Point'),
+        _dv('FEELS_LIKE', 17, 'Feels Like'),
         _dv('HEATIX', 17, 'Heat Index'),
         _dv('BARPRES', 23, 'Barometric Pressure'),
+        _dv('WINDDIR', 76, 'Wind Direction'),
+        _dv('WIND_CARD', 25, 'Wind Compass Direction'),
+        _dv('SPEED', 48, 'Wind Speed'),
+        _dv('WIND_AVG', 48, 'Average Wind Speed'),
+        _dv('RAIN_TODAY', 105, 'Rain Today'),
         _dv('IN_TEMP', 17, 'Indoor Temperature'),
         _dv('IN_HUM', 22, 'Indoor Humidity'),
         _dv('REM_TEMP', 17, 'Remote Temperature'),
         _dv('REM_HUM', 22, 'Remote Humidity'),
-        _dv('SOIL_TEMP', 17, 'Soil Temperature'),
+        _dv('SOILT', 17, 'Soil Temperature'),
     ]
 
     def update(self, device):

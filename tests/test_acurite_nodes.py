@@ -89,8 +89,62 @@ def test_atlas_full_payload():
     assert an.CARDINALS[node.set['WIND_CARD'][0]] == 'W'
     assert node.set['RAIN_TODAY'] == (0.25, 105)
     assert node.set['LTNG_COUNT'][0] == 4
-    assert node.set['LTNG_LAST'] == (6.0, 116)
+    assert node.set['DISTANC'] == (6.0, 116)
     assert 'LAST_CHECKIN' in node.set
+
+
+def test_real_5in1ws_payload_lands_on_the_generic_node():
+    # Payload copied from the live plugin log (device 1790424, model 5in1WS).
+    d = device(model_code='5in1WS', sensors=[
+        sensor('Barometric Pressure', 30.09, 'inHg'), sensor('Dew Point', 50, 'F'),
+        sensor('Feels Like', 55, 'F'), sensor('Humidity', 84, '%RH'),
+        sensor('Rainfall', 0.0, 'in'), sensor('Temperature', 55.0, 'F'),
+        sensor('Wind Direction', 203, ''), sensor('Wind Speed', 0, 'mph'),
+        sensor('WindSpeedAvg', 0, 'mph')])
+    assert an.MODEL_CLASSES.get(d['model_code'], an.AcuriteDevice) is an.AcuriteDevice
+    node = FakeNode(an.AcuriteDevice)
+    an.apply_device(node, d)
+    assert node.set['RAIN_TODAY'] == (0.0, 105)
+    assert node.set['SPEED'] == (0.0, 48)
+    assert node.set['WIND_AVG'] == (0.0, 48)
+    assert node.set['WINDDIR'][0] == 203.0
+    assert an.CARDINALS[node.set['WIND_CARD'][0]] == 'SSW'
+    assert node.set['FEELS_LIKE'] == (55.0, 17)
+    assert node.set['CLITEMP'] == (55.0, 17)
+    # a 5in1WS sends no Rainrate/UV/light, so those must not be offered
+    drivers = {x['driver'] for x in an.AcuriteDevice.drivers}
+    assert not drivers & {'RAINRT', 'UV', 'LUMIN', 'WINDCH'}
+
+
+def test_real_lightning_tower_payload():
+    # Payload copied from the live plugin log (device 985791, model LightningT).
+    d = device(model_code='LightningT', sensors=[
+        sensor('Barometric Pressure', 30.09, 'inHg'), sensor('Dew Point', 48, 'F'),
+        sensor('Humidity', 59, '%RH'), sensor('Interference', 0, ''),
+        sensor('Temperature', 62.2, 'F')],
+        wired=[sensor('LightningClosestStrikeDist', None, 'MI'),
+               sensor('LightningLastStrikeDist', None, 'MI'),
+               sensor('LightningStrikeCnt', 0, '')])
+    node = FakeNode(an.AcuriteLightningT)
+    an.apply_device(node, d)
+    assert node.set['LTNG_COUNT'][0] == 0.0
+    assert 'DISTANC' not in node.set
+    assert 'LTNG_CLOSEST' not in node.set
+
+
+def test_standard_ids_used_where_available():
+    for cls in (an.AcuriteAtlas, an.AcuriteLightningT, an.AcuriteDevice):
+        names = {d['driver'] for d in cls.drivers}
+        assert 'LTNG_LAST' not in names
+        assert 'SOIL_TEMP' not in names
+    assert 'DISTANC' in {d['driver'] for d in an.AcuriteLightningT.drivers}
+    assert 'SOILT' in {d['driver'] for d in an.AcuriteDevice.drivers}
+
+
+def test_soil_temperature_reported_on_generic_node():
+    node = FakeNode(an.AcuriteDevice)
+    an.apply_device(node, device(model_code='Other', sensors=[sensor('Soil Temp', 61.5, 'F')]))
+    assert node.set['SOILT'] == (61.5, 17)
 
 
 def test_missing_sensors_do_not_abort():
@@ -125,7 +179,7 @@ def test_metric_units_select_metric_uoms():
     assert node.set['CLITEMP'][1] == 4
     assert node.set['SPEED'][1] == 32
     assert node.set['RAIN_TODAY'][1] == 82
-    assert node.set['LTNG_LAST'][1] == 83
+    assert node.set['DISTANC'][1] == 83
 
 
 def test_tower_ignores_wind():
@@ -174,3 +228,13 @@ def test_driver_ids_match_sensor_table():
             name = d['driver']
             assert name in ('ST', 'BATLVL', 'LAST_CHECKIN', 'WIND_CARD') or name in an.SENSORS, name
             assert len(name) <= 30
+
+
+def test_profile_matches_node_drivers():
+    import json
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'profile.json')
+    with open(path, encoding='utf-8') as f:
+        profile = json.load(f)
+    defs = {n['id']: {p['id'] for p in n['properties']} for n in profile['nodedefs']}
+    for cls in (an.AcuriteAtlas, an.AcuriteLightningT, an.AcuriteDevice):
+        assert {d['driver'] for d in cls.drivers} == defs[cls.id], cls.id

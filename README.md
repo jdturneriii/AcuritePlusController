@@ -15,13 +15,21 @@ If the login is rejected, polling pauses and a notice appears so your account is
 
 Every node: **Device Status** (Green/Yellow/Red), **Battery Level** (Normal/Low), **Minutes Since Last Check-In**.
 
-| Node | Readings |
-|---|---|
-| Atlas (5-in-1) | temperature, feels like, heat index, wind chill, humidity, dew point, pressure, wind speed, average wind speed, wind direction (degrees and compass), rain today, rain rate, light intensity, UV index, lightning strikes / last / closest distance |
-| Lightning Tower | temperature, feels like, heat index, humidity, dew point, pressure, lightning strikes / last / closest distance |
-| Acurite Device (anything else) | temperature, humidity, dew point, heat index, pressure, indoor/remote/soil temperature, indoor/remote humidity |
+| Node | Used for model codes | Readings |
+|---|---|---|
+| Atlas | `Atlas` | temperature, feels like, heat index, wind chill, humidity, dew point, pressure, wind speed, average wind speed, wind direction (degrees and compass), rain today, rain rate, light intensity, UV index, lightning strikes / last / closest distance |
+| Lightning Tower | `LightningT` | temperature, feels like, heat index, humidity, dew point, pressure, lightning strikes / last / closest distance |
+| Acurite Device | anything else, including the `5in1WS` 5-in-1 station | temperature, feels like, humidity, dew point, heat index, pressure, wind speed, average wind speed, wind direction (degrees and compass), rain today, indoor/remote/soil temperature, indoor/remote humidity |
 
-A reading a device does not report is left unset (not shown as 0). Counters the cloud reports as 0 (lightning, rain) are shown as 0.
+A reading a device does not report is left unset. Counters the cloud reports as 0 (lightning, rain) are shown as 0.
+
+## Property ids and programs
+
+IoX loads programs at boot, before a plugin has started. Properties with a standard id (for example `DISTANC`, `SOILT`, `CLITEMP`) are already known to IoX at that moment, so programs that use them load cleanly. Properties with a plugin-defined id (for example `FEELS_LIKE`, `RAIN_TODAY`, `LTNG_COUNT`, `LTNG_CLOSEST`, `WIND_AVG`) only exist once the plugin has started, so a program that uses one of them can fail to load after a reboot (IoX error -7121) until it is edited again. Last Strike Distance and Soil Temperature use standard ids for this reason. If you build programs on a plugin-defined property, expect to re-save them after a reboot.
+
+## Upgrading from 1.0.0
+
+Last Strike Distance changed id from `LTNG_LAST` to `DISTANC`, and Soil Temperature from `SOIL_TEMP` to `SOILT`. Programs that used the old ids must be opened once and the condition re-selected.
 
 ## Units
 
@@ -31,8 +39,8 @@ Units follow the unit the myAcuRite API reports for each reading, so US and metr
 
 * Polling every 2 minutes; the cloud itself updates every few minutes.
 * **Feels Like:** the cloud omits it when it equals the temperature, so the plugin then shows the temperature.
-* **Wind Speed** is the cloud's `Wind Speed` reading (some third-party tools treat it as the gust); **Average Wind Speed** is `WindSpeedAvg` (a 5 minute average per Acurite's glossary).
-* **Rain Today** is the cloud's `Rainfall` reading, which community sources describe as accumulation since midnight. **Rain Rate** is the cloud's `Rainrate` reading; its exact unit semantics are not confirmed.
+* **Wind Speed** is the cloud's `Wind Speed` reading (some third-party tools treat it as the gust); **Average Wind Speed** is `WindSpeedAvg`. Acurite's own documents give its averaging window inconsistently (2 minutes in the 5-in-1 manuals, 5 minutes in the online glossary), so treat the window as unconfirmed.
+* **Rain Today** is the cloud's `Rainfall` reading. The myAcuRite documentation describes its dashboard "Rain Total" as the rainfall recorded for the current day, but whether the API's `Rainfall` field resets at midnight has not been confirmed. **Rain Rate** is the cloud's `Rainrate` reading, which a `5in1WS` station does not send, so it only appears on the Atlas node.
 * Water leak, water temperature and water flow sensors are not mapped yet.
 * On the first refresh the log lists every sensor code, value and unit per device at INFO level, and flags codes that are not shown on a node. This is how unmapped sensors are found.
 * Sensor names are taken from the original plugin's source and public community posts about the myAcuRite API. The API is undocumented and may change.

@@ -12,3 +12,4 @@ crash.log
 *.pid
 *.lock
 .pytest_cache/
+dist/
