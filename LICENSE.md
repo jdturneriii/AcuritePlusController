@@ -11,6 +11,9 @@ This plugin's development referenced the following licensed source(s). Attributi
 - [GitHub - UniversalDevicesInc-PG3/udi-poly-kasa · GitHub](https://github.com/UniversalDevicesInc-PG3/udi-poly-kasa) -- License: MIT
 - [GitHub - exking/udi-hue-poly: Hue interface Poly for Polyglot v2](https://github.com/exking/udi-hue-poly) -- License: MIT
 - [GitHub - UniversalDevicesInc/udi-poly-template-python: Node server template for Polyglot based node servers · GitHub](https://github.com/UniversalDevicesInc/udi-poly-template-python) -- License: MIT
+- [udi-poly-ELK/README.md at master · UniversalDevicesInc-PG3/udi-poly-ELK · GitHub](https://github.com/UniversalDevicesInc-PG3/udi-poly-ELK/blob/master/README.md) -- License: MIT
+- [GitHub - UniversalDevicesInc/udi-example2-poly: Example node server that simply increments a count. This is demonstrating how to create a simple node server that has only a controller node.](https://github.com/UniversalDevicesInc/udi-example2-poly) -- License: MIT
+- [GitHub - UniversalDevicesInc/udi-example1-poly: Example node server that simply increments a count. This is demonstrating how to create a simple node server that doesn't have a controller node and creates only a device node.](https://github.com/UniversalDevicesInc/udi-example1-poly) -- License: MIT
 
 ## MIT License (this plugin's own code)
 

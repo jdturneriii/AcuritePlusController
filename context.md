@@ -10,3 +10,9 @@ Sources consulted: GitHub - jimboca/udi-harmony-poly (MIT), GitHub - jimboca/udi
 
 Sources consulted: Copy of 5-in-1 Weather Sensor Installation, 5-in-1 Weather Sensor Installation, Instruction Manual Display for 5-in-1 Weather Sensor model 06022, 5-in-1 Weather Sensor: Temperature, Humidity, Rainfall, Wind Speed, Wind Direction- Weather Sensors and Parts, User Manual of Product 1: AcuRite Iris (5-in-1) Indoor/Outdoor Wireless Weather, Instruction Manual Display for 5-in-1 Weather Sensor, 5-in-1 Weather Station, Instruction Manual Questions? Contact Customer Support at (844) 228-5465 or, ACURITE Display for 5-in-1 Weather Sensor Instruction Manual
 
+## 2026-12-02T01:54:33.589287+00:00
+
+README-only update: water leak/temperature/flow sensors documented as unsupported and untested on real hardware (they were never mapped in code); Rainfall documented as resetting at midnight per the owner's own 5-in-1 station; added a short tagline. No code, profile or version change.
+
+Sources consulted: Polyglot v3 (PG3x) - Universal Devices Forum, udi-poly-ELK/README.md at master · UniversalDevicesInc-PG3/udi-poly-ELK · GitHub (MIT), How to add Acurite sensors - AcuRite - Universal Devices Forum, GitHub - UniversalDevicesInc/udi-example2-poly: Example node server that simply increments a count. This is demonstrating how to create a simple node server that has only a controller node. (MIT), GitHub - UniversalDevicesInc/udi-example1-poly: Example node server that simply increments a count. This is demonstrating how to create a simple node server that doesn't have a controller node and creates only a device node. (MIT), Node server Tutorial - Universal Devices, Inc. Wiki
+
